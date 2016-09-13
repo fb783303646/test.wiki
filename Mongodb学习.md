@@ -19,3 +19,4 @@
 4、数据库（database）：多个集合（collection），逻辑上组织在一起，就是数据库（database）。
 
 5、一个MongoDB实例支持多个数据库（database）。
+
