@@ -35,9 +35,15 @@ Schema —— 一种以文件形式存储的数据库模型骨架，无法直接
 定义
 
 var mongoose = require("mongoose")
+
 var TestSchema = new mongoose.Schema({
+
     name : {type:String},
+
     age : {type:Number,default:0},
+
     time : {type:Date,default:Date.now},
+
     emial : {type:String,default:''}
+
 });
