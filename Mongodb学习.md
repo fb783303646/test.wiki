@@ -13,7 +13,7 @@ mongod.exe --dbpath c:\data\db
 
 （1）mongoose 文档 http://mongoosejs.com/docs/guide.html
 
-（2）别人的学习笔记 http://blog.csdn.net/sinat_25127047/article/details/50560167
+
 
 **#第二章**
 
