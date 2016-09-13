@@ -2,7 +2,7 @@
 
 1、Mongodb的安装：http://www.runoob.com/mongodb/mongodb-window-install.html
 
-(1)为了从命令提示符下运行MongoDB服务器，你必须从MongoDB目录的bin目录中执行mongod.exe文件。
+（1）、为了从命令提示符下运行MongoDB服务器，你必须从MongoDB目录的bin目录中执行mongod.exe文件。
 
 <pre><code>
 mongod.exe --dbpath c:\data\db
