@@ -20,3 +20,24 @@
 
 5、一个MongoDB实例支持多个数据库（database）。
 
+MongoDB基础
+
+Schema ： 一种以文件形式存储的数据库模型骨架，不具备数据库的操作能力
+
+Model ： 由Schema发布生成的模型，具有抽象属性和行为的数据库操作对
+
+Entity ： 由Model创建的实体，他的操作也会影响数据库
+
+Schema 
+
+Schema —— 一种以文件形式存储的数据库模型骨架，无法直接通往数据库端，也就是说它不具备对数据库的操作能力，仅仅只是数据库模型在程序片段中的一种表现，可以说是数据属性模型(传统意义的表结构)，又或着是“集合”的模型骨架。 
+
+定义
+
+var mongoose = require("mongoose")
+var TestSchema = new mongoose.Schema({
+    name : {type:String},
+    age : {type:Number,default:0},
+    time : {type:Date,default:Date.now},
+    emial : {type:String,default:''}
+});
